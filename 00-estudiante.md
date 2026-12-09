@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:Pintos Maia Josefina
+- **Tecnicatura:** Comercio Exterior 
+- **Cohorte / turno:* Manana
+- **Fecha:** 09.12.26
